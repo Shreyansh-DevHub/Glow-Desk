@@ -30,13 +30,12 @@ builds/
 *.pem
 *.mobileprovision
 
-# Editor / OS / agent files
+# Editor / OS 
 .DS_Store
 Thumbs.db
 .idea/
 .vscode/
 *.iml
-.freebuff/
 *.log
 
 # Environment and secrets
