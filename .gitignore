@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+
+# Expo / React Native local state and build output
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+*.orig.*
+*.jsbundle
+*.tsbuildinfo
+
+# Generated native projects (run `npx expo prebuild` to recreate)
+/android/
+/ios/
+
+# Native build output (also inside local modules)
+**/build/
+**/.gradle/
+**/.cxx/
+
+# Local build toolchain, SDK, JDK, logs and signing files
+.toolchain/
+builds/
+*.apk
+*.aab
+*.keystore
+*.jks
+*.p12
+*.pem
+*.mobileprovision
+
+# Editor / OS / agent files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+.freebuff/
+*.log
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+local.properties
+
+# Debug / cache
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.cache/
+coverage/
