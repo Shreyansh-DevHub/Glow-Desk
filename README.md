@@ -36,14 +36,26 @@ Leave it beside your laptop: slow patterns on true black, a thin clock, and your
 
 ## 📸 Preview
 
-<!--
-  Add screenshots to a /docs or /assets folder and swap these in, e.g.:
-  <img src="assets/aurora.png" width="220" />
--->
+<div align="center">
 
-| 🌌 Aurora | 🌆 Neon Grid | 🌧️ Rain Glass | 🎬 Video BG |
-| :---: | :---: | :---: | :---: |
-| *screenshot soon* | *screenshot soon* | *screenshot soon* | *screenshot soon* |
+<table>
+  <tr>
+    <td align="center"><img src="assets/video-bg.jpeg" width="220" alt="Video background with clock, calendar and weather" /></td>
+    <td align="center"><img src="assets/aurora.jpeg" width="220" alt="Aurora pattern" /></td>
+    <td align="center"><img src="assets/neon-grid.jpeg" width="220" alt="Neon Grid pattern" /></td>
+    <td align="center"><img src="assets/rain-on-glass.jpeg" width="220" alt="Rain Glass pattern" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🎬 Video BG</b> ⭐</td>
+    <td align="center"><b>🌌 Aurora</b></td>
+    <td align="center"><b>🌆 Neon Grid</b></td>
+    <td align="center"><b>🌧️ Rain Glass</b></td>
+  </tr>
+</table>
+
+<sub>Clock, calendar and weather/AQI card shown on every screen. All of it is optional.</sub>
+
+</div>
 
 ---
 
